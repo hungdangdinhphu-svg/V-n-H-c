@@ -36,6 +36,17 @@ Nghệ thuật dùng NGÔN TỪ để phán ánh (thường tỏ ra không thậ
 
 > **Văn học là nghệ thuật dùng NGÔN TỪ để phản ánh đời sống và thể hiện tư tưởng, tình cảm của con người, thông qua HÌNH TƯỢNG mang tính hư cấu.**
 
+Wow, cái định nghĩa đó thật sự hữu ích đấy, còn nếu thích thì tự lên wiki mà đọc:
+
+```txt
+
+
+Văn học (chữ Hán: 文學) theo cách nói chung nhất, là bất kỳ tác phẩm nào bằng văn bản. Hiểu theo nghĩa hẹp hơn, thì văn học là dạng văn bản được coi là một hình thức nghệ thuật, hoặc bất kỳ một bài viết nào được coi là có giá trị nghệ thuật hoặc trí tuệ, thường là do cách thức triển khai ngôn ngữ theo những cách khác với cách sử dụng bình thường. Trong các định nghĩa hiện đại hơn, văn học bao hàm cả các văn bản được nói ra hoặc được hát lên (văn học truyền miệng). Sự phát triển trong công nghệ in ấn đã cho phép phân phối và phát triển các tác phẩm chữ viết, và tạo ra loại văn học điện tử.
+
+
+
+```
+
 Giải thích từng chữ:
 
 - **Phản ánh đời sống**: Nhà văn không viết về hư không. Họ viết về con người thật, xã hội thật, nỗi đau thật, niềm vui thật — nhưng gói nó trong một câu chuyện/bài thơ không có thật 100%.
