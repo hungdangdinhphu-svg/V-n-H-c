@@ -30,7 +30,7 @@ Vì vậy thứ tự đọc tôi cho là đáng quan tâm:
 
 ### 1.1. Văn học là gì? Bịa một thứ không có thật có tác dụng lách để nói một thứ khác gián tiếp qua nó không?
 
-Định nghĩa cốt lõi (nhớ đúng câu này):
+Kiểu định nghĩa nó na ná vầy:
 
 Nghệ thuật dùng NGÔN TỪ để phán ánh (thường tỏ ra không thật sự chặt chẽ) Tư tưởng (liên quan Triết học), cảm xúc, đời sống, thông qua HÌNH TƯỜNG tỏ ra mang tính hư cấu.
 
@@ -42,16 +42,16 @@ Giải thích từng chữ:
 - **Hình tượng** (hiểu đơn giản: *con người, sự vật, cảnh vật được dựng lên trong tác phẩm, mang ý nghĩa khái quát hơn chính nó*). Ví dụ: nhân vật chị Dậu không chỉ là "một người phụ nữ nông dân tên Dậu" — chị là **hình tượng** của người nông dân Việt Nam trước Cách mạng: nghèo khổ nhưng giàu lòng thương yêu và sức phản kháng.
 - **Hư cấu** (bịa, tưởng tượng ra, không có thật trong thực tế) — nhưng **hư cấu để nói sự thật lớn hơn**, chứ không phải bịa để nói dối. Đây là nghịch lý quan trọng nhất của văn học: *dùng cái không có thật để nói cái thật nhất*.
 
-**Vì sao biết điều này giúp bạn làm bài?**
-Bất cứ khi nào đề hỏi "tác phẩm phản ánh điều gì / nói lên điều gì", bạn luôn phải trả lời theo 2 lớp:
+**Vì sao biết điều này tỏ ra hữu ích?**
+Bất cứ khi nào đề hỏi "tác phẩm phản ánh điều gì / nói lên điều gì", bạn có thể phải trả lời theo 2 lớp:
 - Lớp 1 (bề mặt – cái được kể/tả): Chuyện gì xảy ra, ai, ở đâu.
 - Lớp 2 (chiều sâu – cái được gửi gắm): Qua chuyện đó, tác giả muốn nói gì về con người/cuộc đời/xã hội.
 
-Người mới học hay dừng ở Lớp 1 (chỉ kể lại chuyện) → mất điểm. 8+ điểm luôn đòi hỏi đi đến Lớp 2.
+Nếu hay dừng ở Lớp 1 (chỉ kể lại chuyện) → hết cứu.
 
 ---
 
-### 1.2. Mô hình giao tiếp văn học (sơ đồ phải nhớ)
+### 1.2. Mô hình giao tiếp văn học (sơ đồ, ừ là sơ đồ)
 
 ```
 HIỆN THỰC ĐỜI SỐNG  →  TÁC GIẢ  →  VĂN BẢN (tác phẩm)  →  NGƯỜI ĐỌC (bạn)
@@ -69,34 +69,34 @@ Mỗi mắt xích sinh ra một **góc phân tích**:
 | Văn bản | Nội dung + Hình thức nghệ thuật (chiếm 90% các câu hỏi phân tích) | "Phân tích đoạn thơ/đoạn văn sau" |
 | Người đọc | Thông điệp, bài học, liên hệ bản thân | "Thông điệp tác phẩm gửi đến em là gì?" |
 
-→ Khi bí ý tưởng viết bài, hãy **chạy qua lần lượt 4 mắt xích này** — gần như lúc nào cũng tìm được điều để viết.
+→ Khi bí ý tưởng viết bài, hãy **chạy qua lần lượt 4 mắt xích này** — gần như lúc nào cũng tìm được điều để viết, chắc thế?
 
 ---
 
-### 1.3. Hai trục duy nhất của một tác phẩm: NỘI DUNG và HÌNH THỨC
+### 1.3. Hai trục (ừ, hy vọng chỉ có 2 cái này, hoặc không, tôi chả quan tâm) của một tác phẩm: NỘI DUNG và HÌNH THỨC
 
-Đây là nguyên lý quan trọng nhất của toàn bộ tài liệu. **Mọi thuật ngữ lý luận văn học, không trừ một từ nào, đều là câu trả lời cho 1 trong 2 câu hỏi sau:**
+Đây là nguyên lý quan trọng đáng quan tâm. **Các thuật ngữ lý luận văn học, các từ nào, thường tỏ ra đều là câu trả lời cho 1 trong 2 câu hỏi sau:**
 
-> **(A) NỘI DUNG — "Tác phẩm đang NÓI VỀ CÁI GÌ?"**
+> **(A) NỘI DUNG — "Tác phẩm đang NÓI VỀ CÁI GÌ?"** (kiểu như phải đọc tác phẩm thì mới biết rõ được)
 > (đề tài, chủ đề, tư tưởng, cảm hứng, hiện thực được phản ánh, nhân vật nói về điều gì...)
 
-> **(B) HÌNH THỨC (NGHỆ THUẬT) — "Tác phẩm NÓI BẰNG CÁCH NÀO?"**
+> **(B) HÌNH THỨC (NGHỆ THUẬT) — "Tác phẩm NÓI BẰNG CÁCH NÀO?"** (Yea, trong như một cái công cụ tổng quát nào đó, tôi chả biết, tôi không rõ có cách giải thích chặt chẽ nào khác không, nghe chả tường minh lắm nhỉ, dù gì đây cũng chả phải Toán)
 > (thể loại, kết cấu, ngôn ngữ, hình ảnh, biện pháp tu từ, nhịp điệu, điểm nhìn trần thuật...)
 
-**Vì sao đây là chìa khóa tối giản hóa cả môn học?**
-Vì khi gặp một thuật ngữ lạ (ví dụ "giọng điệu trần thuật", "cấu tứ", "nhan đề"...), bạn chỉ cần tự hỏi: *"Đây là nói CÁI GÌ hay nói CÁCH NÀO?"* — và bạn đã hiểu được 70% bản chất của nó dù chưa học định nghĩa chính xác.
+**Hy vọng tối giản hóa cả môn học?**
+Vì khi gặp một thuật ngữ lạ (ví dụ "giọng điệu trần thuật", "cấu tứ", "nhan đề"...), bạn chỉ cần tự hỏi: *"Đây là nói CÁI GÌ hay nói CÁCH NÀO?"* — và bạn đã hiểu được kha khá bản chất của nó dù chưa học định nghĩa chính xác.
 
 Ví dụ áp dụng ngay:
 - "Chủ đề", "tư tưởng", "cảm hứng chủ đạo" → đều thuộc trục **NỘI DUNG**.
 - "Biện pháp tu từ", "nhịp thơ", "điểm nhìn", "kết cấu" → đều thuộc trục **HÌNH THỨC**.
 
-Và bài văn phân tích hay nhất luôn có cấu trúc: **chỉ ra HÌNH THỨC → suy ra NỘI DUNG mà hình thức đó biểu đạt → đánh giá giá trị.** Đây gọi là thao tác **phân tích nghệ thuật để làm nổi bật nội dung**, là xương sống của *mọi* bài văn nghị luận văn học.
+Và bài văn phân tích hay thường có cấu trúc (chắc thế, ai biết): **chỉ ra HÌNH THỨC → suy ra NỘI DUNG mà hình thức đó biểu đạt → đánh giá giá trị.** Thao tác **phân tích nghệ thuật để làm nổi bật nội dung**, là xương sống của nhiều bài văn nghị luận văn học. Tôi chả quan tâm đâu, lol.
 
 ---
 
 ### 1.4. Phương thức biểu đạt (văn bản "nói" bằng cách nào ở tầm câu/đoạn)
 
-Có 6 phương thức, nhưng văn học chủ yếu dùng 4 phương thức đầu:
+Có 6 phương thức, nhưng văn học chủ yếu dùng 4 phương thức đầu (nghe cái từ chủ yếu nhìn ngứa nhỉ? đôi khi dành thời gian học mã hóa với godel numbering còn thú vị hơn lol?):
 
 | Phương thức | Là gì | Dấu hiệu nhận biết nhanh |
 |---|---|---|
@@ -107,13 +107,15 @@ Có 6 phương thức, nhưng văn học chủ yếu dùng 4 phương thức đ�
 | Thuyết minh | Giới thiệu, cung cấp tri thức khách quan | Số liệu, đặc điểm khách quan, không cảm xúc |
 | Hành chính – công vụ | Văn bản nhà nước, đơn từ | Ít gặp trong phân tích văn học |
 
-**Lưu ý quan trọng**: Một văn bản văn học thực tế luôn là **sự kết hợp** nhiều phương thức (vd: một đoạn truyện vừa tự sự vừa miêu tả vừa biểu cảm). Đề thường hỏi "phương thức biểu đạt chính" — nghĩa là phương thức **chiếm tỉ lệ/vai trò chủ đạo**, không phải phương thức duy nhất.
+**Lưu ý quan trọng (hy vọng là quan trọng)**: Một văn bản văn học thực tế tỏ ra thường là **sự kết hợp** nhiều phương thức (vd: một đoạn truyện vừa tự sự vừa miêu tả vừa biểu cảm). Đề bài có vẻ thường hỏi "phương thức biểu đạt chính" — nghĩa là phương thức **chiếm tỉ lệ/vai trò chủ đạo**, không phải phương thức duy nhất.
 
 ---
 
 ### 1.5. Bốn loại văn bản lớn trong chương trình GDPT 2018 (THPT)
 
-Chương trình Ngữ văn 2018 chia văn bản thành 4 loại lớn, mỗi loại có "luật chơi" riêng — đây chính là lý do Phần 2, 3, 4, 5 của tài liệu này tách riêng:
+(ai biết, chắc thế)
+
+Chương trình Ngữ văn 2018 chia văn bản thành 4 loại lớn, mỗi loại có cấu trúc nào đó (chắc thế, nếu bảo với tôi rằng mạch điện thuộc lớp bài toán tuyến tính có cấu trúc theo Nodal Analysis tuân thủ Đại số tuyến tính thì tôi còn tin và quan tâm, yea, fr) riêng — đây chính là lý do Phần 2, 3, 4, 5 của tài liệu này tách riêng:
 
 1. **Văn bản tự sự** (truyện ngắn, tiểu thuyết, truyện thơ, sử thi, kí/hồi kí, phóng sự...) — "kể chuyện".
 2. **Văn bản trữ tình** (thơ) — "bộc lộ cảm xúc bằng hình ảnh và nhịp điệu".
