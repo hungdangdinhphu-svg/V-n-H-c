@@ -28,6 +28,8 @@ Vì vậy thứ tự đọc quan trọng:
 
 Định nghĩa cốt lõi (nhớ đúng câu này):
 
+Nghệ thuật dùng NGÔN TỪ để phán ánh (thường tỏ ra không thật sự chặt chẽ) Tư tưởng (liên quan Triết học), cảm xúc, đời sống, thông qua HÌNH TƯỜNG tỏ ra mang tính hư cấu.
+
 > **Văn học là nghệ thuật dùng NGÔN TỪ để phản ánh đời sống và thể hiện tư tưởng, tình cảm của con người, thông qua HÌNH TƯỢNG mang tính hư cấu.**
 
 Giải thích từng chữ:
