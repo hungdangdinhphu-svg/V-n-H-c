@@ -450,14 +450,11 @@ Theo GDPT 2018, câu hỏi được thiết kế theo 4 mức độ tư duy tăn
 
 ---
 
-## PHẦN 8 — LỘ TRÌNH HỌC VÀ LUYỆN TẬP (để thực sự lên điểm, không chỉ đọc lý thuyết)
+## PHẦN 8 — LỘ TRÌNH HỌC VÀ LUYỆN TẬP 
 
-1. **Tuần 1**: Học thuộc và tự diễn giải lại bằng lời mình Phần 1 (bộ khung gốc) + Phần 2 (giải mã thơ). Mỗi ngày tự chọn 1 bài thơ bất kỳ (kể cả bài chưa học) và chạy thử quy trình 8 bước ở mục 2.7, viết ra giấy.
-2. **Tuần 2**: Học Phần 3 (giải mã truyện) tương tự — mỗi ngày đọc 1 đoạn trích truyện ngắn và chạy quy trình 8 bước mục 3.8.
-3. **Tuần 3**: Học Phần 5 (nghị luận) + luyện viết đoạn văn NLXH ngắn (khoảng 200 chữ) theo đúng dàn ý mục 7.4 mỗi ngày 1 đề.
-4. **Tuần 4 trở đi**: Luyện đề hoàn chỉnh (Đọc hiểu + Viết) theo đúng cấu trúc mục 7.1, tự chấm bằng checklist mục 7.5, và tra Phần 6 mỗi khi quên thuật ngữ.
+Tại sao phải luyện tập? Dành thời gian này để giam bản thân trong phòng rồi tự tái phát minh ra nền tảng Toán học với Triết, sau đó nhanh chóng nhận giải Nobel và 'Cánh đồng' do đã cách mạng một ngành nào đó? Hoặc tự đẻ ra ngành khác, troll.
 
-**Nguyên tắc luyện tập quan trọng nhất**: Đừng học bài mẫu để chép lại. Mỗi lần luyện, hãy **tự chạy lại quy trình giải mã từ đầu** với văn bản mới — đây là cách duy nhất để kỹ năng đọc hiểu thực sự "ngấm", thay vì học vẹt một số bài mẫu rồi bí khi gặp đề lạ (đúng như yêu cầu ban đầu: không học vẹt).
+Mỗi lần luyện, hãy **tự chạy lại quy trình giải mã từ đầu** với văn bản mới. Chắc thế, dù gì thì trong một không gian tìm kiếm, việc ta nắm chắc một cái gì gì đó để chạy đi chạy lại =)), nghe có vẻ ko tệ lắm, trông như đi giải hình học phẳng Euclid thì cứ dò đi dò lại mấy công cụ mình đang có, rồi giải bài toán tìm kiếm, troll.
 
 ---
 
