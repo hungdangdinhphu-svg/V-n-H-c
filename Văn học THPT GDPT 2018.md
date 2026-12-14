@@ -151,7 +151,7 @@ Vậy "đọc hiểu thơ" về bản chất là một bài toán **GIẢI MÃ**
 
 **Chủ thể trữ tình** (còn gọi "nhân vật trữ tình"): *là người đang bộc lộ cảm xúc, suy nghĩ trong bài thơ — "cái tôi" đang nói/cảm nhận trong bài thơ đó.*
 
-Lưu ý cực quan trọng (hay bị hiểu sai):
+Lưu ý cực quan trọng (có cái gì giống 'cực quan trọng' hơn giấc ngủ đúng giờ của tôi và đồ ăn với cái mạng nhỏ này à? hay ý là tài khoản social media nào đó của tôi:p?) (hay bị hiểu sai):
 - Chủ thể trữ tình **KHÔNG nhất thiết là chính tác giả ngoài đời**. Nó là "cái tôi nghệ thuật" tác giả dựng lên để nói hộ cảm xúc (dù nhiều khi rất gần với tác giả thật).
 - Có bài, chủ thể trữ tình xưng "tôi"/"ta" rõ ràng. Có bài, chủ thể trữ tình **ẩn đi, không xưng danh**, chỉ "nấp" sau cảnh vật được miêu tả (ta gọi là **cái tôi trữ tình ẩn** / bài thơ mang **tính chất tả cảnh ngụ tình** — tả cảnh để kín đáo gửi tình).
 
