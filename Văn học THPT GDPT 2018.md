@@ -7,26 +7,26 @@
 
 ## PHẦN 0 — CÁCH DÙNG TÀI LIỆU NÀY (đọc trước khi học)
 
-Tài liệu này không bắt bạn **học thuộc** hàng trăm khái niệm rời rạc. Triết lý của nó là:
+Tôi không hứng thú lắm với khái niệm rời rạc. Chủ yếu thì, có hướng này cũng được:
 
-> **Có một bộ khung gốc rất nhỏ (Phần 1). Mọi thuật ngữ, mọi kỹ năng đọc hiểu, mọi dàn ý bài văn ở các phần sau đều là HỆ QUẢ suy ra được từ bộ khung đó.**
+> **Có một bộ khung gốc đủ nhỏ (Phần 1). Các thuật ngữ, kỹ năng đọc hiểu, dàn ý bài văn ở các phần sau tỏ ra là hệ quả (hoặc thật sự là hệ quả) suy ra được từ bộ khung đó.**
 
-Vì vậy thứ tự đọc quan trọng:
+Vì vậy thứ tự đọc tôi cho là đáng quan tâm:
 
-1. **Phần 1** — học thuộc lòng, hiểu tới mức có thể tự giải thích lại bằng lời của mình. Đây là "DNA" của toàn bộ môn Văn.
-2. **Phần 2, 3, 4** — đây là bộ khung được "khai triển" riêng cho Thơ, Truyện, Kịch. Mỗi phần đều có một **giải thuật đọc hiểu từng bước** — đây chính là thứ sẽ chữa bệnh "đọc chữ tiếng Việt như người ngoài hành tinh" của bạn.
-3. **Phần 5** — văn nghị luận (loại văn bản thứ tư, không phải "văn học hư cấu" nhưng vẫn nằm trong chương trình Ngữ văn).
-4. **Phần 6** — bảng tra thuật ngữ. Dùng để tra cứu khi quên, **không cần học thuộc trước**, vì 90% các từ trong đó chỉ là biến thể của những gì đã học ở Phần 1–4.
+1. **Phần 1** — học thuộc lòng, hiểu tới mức có thể tự giải thích lại bằng lời của mình. Chắc vậy?
+2. **Phần 2, 3, 4** — đây là bộ khung riêng cho Thơ, Truyện, Kịch. Mỗi phần có **giải thuật từng bước**
+3. **Phần 5** — văn nghị luận (loại văn bản thứ tư, không phải "văn học hư cấu" nhưng vẫn nằm trong chương trình Ngữ văn à?).
+4. **Phần 6** — bảng tra thuật ngữ. Dùng để tra cứu khi quên, **không cần học thuộc trước**, vì đa phần các từ trong đó chỉ là biến thể của những gì đã học ở Phần 1–4
 5. **Phần 7** — áp cụ thể vào cấu trúc đề thi thật (đọc hiểu + viết) để biết chính xác phải làm gì trong phòng thi.
 6. **Phần 8** — lộ trình luyện tập.
 
-**Quy ước về thuật ngữ**: Mỗi khi một từ Hán Việt hoặc thuật ngữ chuyên ngành xuất hiện **lần đầu**, nó sẽ được in **in đậm**, kèm ngay phần giải nghĩa bằng tiếng Việt thông thường trong ngoặc. Không có từ nào được dùng mà không giải thích.
+**Quy ước về thuật ngữ**: Mỗi khi một từ Hán Việt hoặc thuật ngữ chuyên ngành xuất hiện **lần đầu**, nó sẽ được in **in đậm**, kèm ngay phần giải nghĩa bằng tiếng Việt thông thường trong ngoặc. Không có từ nào được dùng mà không giải thích (hy vọng thế).
 
 ---
 
-## PHẦN 1 — BỘ KHUNG GỐC (chỉ cần nhớ 6 ý, suy ra được gần hết môn Văn)
+## PHẦN 1 — KHUNG GỐC
 
-### 1.1. Văn học là gì? — "Nói thật bằng cách bịa"
+### 1.1. Văn học là gì? Bịa một thứ không có thật có tác dụng lách để nói một thứ khác gián tiếp qua nó không?
 
 Định nghĩa cốt lõi (nhớ đúng câu này):
 
