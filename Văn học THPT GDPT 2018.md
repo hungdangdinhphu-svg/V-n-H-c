@@ -1,7 +1,7 @@
 Đáng quan tâm? : https://thbausen.hcm.edu.vn/chuong-trinh-chinh-thuc/chuong-trinh-giao-duc-pho-thong-2018-mon-ngu-van/ctmb/85329/442904
 
 # NỀN TẢNG LÝ LUẬN VĂN HỌC THPT — THEO CHƯƠNG TRÌNH GDPT 2018
-### Tài liệu dành cho người **mất gốc hoàn toàn** — mục tiêu: từ ~5 điểm lên 8+ điểm
+### Hưng.
 
 ---
 
