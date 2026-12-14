@@ -467,6 +467,8 @@ Tại sao phải luyện tập? Dành thời gian này để giam bản thân tr
 
 Mỗi lần luyện, hãy **tự chạy lại quy trình giải mã từ đầu** với văn bản mới. Chắc thế, dù gì thì trong một không gian tìm kiếm, việc ta nắm chắc một cái gì gì đó để chạy đi chạy lại =)), nghe có vẻ ko tệ lắm, trông như đi giải hình học phẳng Euclid thì cứ dò đi dò lại mấy công cụ mình đang có, rồi giải bài toán tìm kiếm, troll.
 
+Điều này cũng bình thường thôi, khi giả sử có 1 thằng nào đó, chẳng hạn như ở A00 và A01 chẳng hạn, khứa đó lúc rảnh lôi bài tập toán với lý ra làm nghe hợp lý hơn nhiều là nó luyện tập viết vài cái bài văn. Vì tại sao phải học văn chứ? Tôi thấy đầu tư thời gian cho triết học để rồi nó tự lan sang Khoa học và Nghiên cứu và một mớ thứ khác, nghe đúng sướng, tại sao tôi lại phải quan tâm đến văn học, nó gần như khá dư thừa nếu tôi phải học kỹ lại nó, tôi dùng nó bản năng, và tôi chả khẳng định nó vô dụng, chỉ là tôi không quan tâm, và nó còn không phải công cụ đủ tốt để tôi đem ra phân tích những thứ tôi gặp phổ biến trong việc đọc báo học thuật của mình.
+
 ---
 
 *Tài liệu được biên soạn dựa trên tinh thần và cấu trúc của Chương trình Giáo dục phổ thông 2018 môn Ngữ văn (Bộ GD&ĐT) cấp Trung học phổ thông, tổng hợp từ các khái niệm lý luận văn học cơ bản được giảng dạy trong chương trình.*
