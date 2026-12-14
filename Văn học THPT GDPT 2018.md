@@ -135,7 +135,7 @@ Bốn bước này — **Nhận diện → Lý giải mục đích → Khái qu�
 ---
 
 ## PHẦN 2 — GIẢI MÃ THƠ TRỮ TÌNH
-### (Phần dành riêng để chữa bệnh "đọc thơ như hành tinh khác")
+### (thật buồn cười, từ 'giải mã' trông khá thích hợp, nhưng tôi thật ngứa mắt, thà nó ghi là 'thuật toán Shor có thể phá được mã hóa RSA-2048 khi chạy trên một máy tính lượng tử đủ lớn và có sửa lỗi' nghe đáng quan tâm hơn đấy? AES-256, SHA-256 khá hay, đáng quan tâm, tôi còn muốn bạn học thêm FFT nữa, hẳn là tin học thủ sẽ thích)
 
 ### 2.1. Vì sao thơ khó đọc hơn văn xuôi? (hiểu bản chất trước khi đọc)
 
