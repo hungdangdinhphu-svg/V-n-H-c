@@ -1,5 +1,7 @@
 Đáng quan tâm? : https://thbausen.hcm.edu.vn/chuong-trinh-chinh-thuc/chuong-trinh-giao-duc-pho-thong-2018-mon-ngu-van/ctmb/85329/442904
 
+Thực tế, nếu quan tâm đến thứ sau thì có thể thấy đủ rõ, tôi chưa nói đến Model Theory, nhưng cũng được, mặc dù ở THPT thì nó chả sâu sắc đến thế : https://vi.wikipedia.org/wiki/Tri%E1%BA%BFt_h%E1%BB%8Dc
+
 # NỀN TẢNG LÝ LUẬN VĂN HỌC THPT — THEO CHƯƠNG TRÌNH GDPT 2018
 ### Hưng.
 
