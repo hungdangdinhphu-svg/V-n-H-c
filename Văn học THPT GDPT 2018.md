@@ -8,6 +8,10 @@ Câu trả lời là **KHÔNG**. Vừa là điểm khai thác, nhưng hẳn cũn
 
 Nói văn học là công cụ nén thông tin? Điều đó chính xác. Nhưng là nén có mất mát.
 
+Việc này, có thể được con người khai thác mang lại 'những điều tốt lành, kiệt tác' nhưng thực tế, nó nằm trong các lý do chủ chốt khiến văn học là công cụ để làm cho những con người khác bị điều hướng suy nghĩ 'xuyên tạc, ảo tưởng và lệch lạc thông tin'.
+
+Cả hai mặt đều rất đáng quan tâm, ngay cả mặt tệ hại của nó, vì nó tệ hại thật.
+
 # NỀN TẢNG LÝ LUẬN VĂN HỌC THPT (hy vọng thế) — THEO CHƯƠNG TRÌNH GDPT 2018
 ### Hưng.
 
