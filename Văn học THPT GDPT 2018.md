@@ -4,6 +4,8 @@ Thực tế, nếu quan tâm đến thứ sau thì có thể thấy đủ rõ, t
 
 Vậy, văn học có đáp ứng được điều kiện này không?: Mỗi một từ/cụm từ ngữ đều chỉ có một định nghĩa chặt chẽ cho nó. Và dù có nhiều từ ngữ có nghĩa 'gần' nhau, nhưng chúng vẫn có định nghĩa khác nhau, phân biệt được.
 
+Câu trả lời là **KHÔNG**. Vừa là điểm khai thác, nhưng hẳn cũng là điểm tệ hại.
+
 
 
 # NỀN TẢNG LÝ LUẬN VĂN HỌC THPT — THEO CHƯƠNG TRÌNH GDPT 2018
