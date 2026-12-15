@@ -6,7 +6,7 @@ Vậy, văn học có đáp ứng được điều kiện này không?: Mỗi m�
 
 Câu trả lời là **KHÔNG**. Vừa là điểm khai thác, nhưng hẳn cũng là điểm tệ hại?
 
-
+Nói văn học là công cụ nén thông tin? Điều đó chính xác. Nhưng là nén có mất mát.
 
 # NỀN TẢNG LÝ LUẬN VĂN HỌC THPT (hy vọng thế) — THEO CHƯƠNG TRÌNH GDPT 2018
 ### Hưng.
