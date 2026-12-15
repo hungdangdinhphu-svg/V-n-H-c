@@ -2,6 +2,10 @@
 
 Thực tế, nếu quan tâm đến thứ sau thì có thể thấy đủ rõ, tôi chưa nói đến Model Theory, nhưng cũng được, mặc dù ở THPT thì nó chả sâu sắc đến thế : https://vi.wikipedia.org/wiki/Tri%E1%BA%BFt_h%E1%BB%8Dc
 
+Vậy, văn học có đáp ứng được điều kiện này không?: Mỗi một từ/cụm từ ngữ đều chỉ có một định nghĩa chặt chẽ cho nó. Và dù có nhiều từ ngữ có nghĩa 'gần' nhau, nhưng chúng vẫn có định nghĩa khác nhau, phân biệt được.
+
+
+
 # NỀN TẢNG LÝ LUẬN VĂN HỌC THPT — THEO CHƯƠNG TRÌNH GDPT 2018
 ### Hưng.
 
