@@ -469,7 +469,7 @@ Mỗi lần luyện, hãy **tự chạy lại quy trình giải mã từ đầu*
 
 Điều này cũng bình thường thôi, khi giả sử có 1 thằng nào đó, chẳng hạn như ở A00 và A01 chẳng hạn, khứa đó lúc rảnh lôi bài tập toán với lý ra làm nghe hợp lý hơn nhiều là nó luyện tập viết vài cái bài văn. Vì tại sao phải học văn chứ? 
 
-Đừng hiểu nhầm, tôi cũng chả thích văn đâu:p, nếu hỏi là cái nào gần hơn thì chắc có Triết với mấy cái na ná NLP thôi.
+Đừng hiểu nhầm, tôi cũng chả thích văn đâu:p, nếu hỏi là cái nào gần hơn thì chắc có Triết với mấy cái na ná NLP thôi. Nếu bảo là cần toàn bộ kiến thức văn học ở THPT để sau này ra đời? Tôi chẳng quan tâm, nếu ai đó khẳng định như vậy thì đưa ra chứng minh, mà tôi còn chả thèm quan tâm, tôi cần học hết THPT để biết nói chuyện?
 
 ---
 
