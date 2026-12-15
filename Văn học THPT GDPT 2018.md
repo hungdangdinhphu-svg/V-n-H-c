@@ -471,6 +471,8 @@ Mỗi lần luyện, hãy **tự chạy lại quy trình giải mã từ đầu*
 
 Đừng hiểu nhầm, tôi cũng chả thích văn đâu:p, nếu hỏi là cái nào gần hơn thì chắc có Triết với mấy cái na ná NLP thôi. Nếu bảo là cần toàn bộ kiến thức văn học ở THPT để sau này ra đời? Tôi chẳng quan tâm, nếu ai đó khẳng định như vậy thì đưa ra chứng minh, mà tôi còn chả thèm quan tâm, tôi cần học hết THPT để biết nói chuyện? Bằng cách thần kỳ nào đó còn có nhiều người cứ thích overhyped văn học ấy =)? Họ cứ nói mấy cái công dụng vốn thuộc Triết học, tôi còn chả biết họ có hiểu gì về Triết hay không, cứ mang hết bưng sang Văn học chỉ cần nó có chữ tiếng việt hay sao ấy nhỉ?
 
+kkk, thứ nghệ thuật không chặt chẽ ?
+
 ---
 
 *Tài liệu được biên soạn dựa trên tinh thần và cấu trúc của Chương trình Giáo dục phổ thông 2018 môn Ngữ văn (Bộ GD&ĐT) cấp Trung học phổ thông, tổng hợp từ các khái niệm lý luận văn học cơ bản được giảng dạy trong chương trình.*
