@@ -8,7 +8,7 @@ Câu trả lời là **KHÔNG**. Vừa là điểm khai thác, nhưng hẳn cũn
 
 
 
-# NỀN TẢNG LÝ LUẬN VĂN HỌC THPT — THEO CHƯƠNG TRÌNH GDPT 2018
+# NỀN TẢNG LÝ LUẬN VĂN HỌC THPT (hy vọng thế) — THEO CHƯƠNG TRÌNH GDPT 2018
 ### Hưng.
 
 ---
