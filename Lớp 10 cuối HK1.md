@@ -412,7 +412,9 @@ NLXH (từ THPT Trần Nguyên Hãn, cô Phạm Hương):
 
 **Ví dụ trên từng trường hợp:**
 
-TH1 (Dạng đề A, vai trò, ý nghĩa, sự cần thiết):
+TH1 (Dạng đề A, **vai trò**, ý nghĩa, sự cần thiết):
+
+
 
 
 
@@ -429,13 +431,13 @@ TH1 (Dạng đề A, vai trò, ý nghĩa, sự cần thiết):
 
 **Ví dụ về 3 đề khác nhau và đáng quan tâm đến việc hiểu rõ đề bài hỏi cái gì:**
 
-+) Viết bài văn nghị luận 600 chữ **bàn về văn hóa truyền thống**
++) Viết bài văn nghị luận 600 chữ **bàn về văn hóa truyền thống** (bàn về...)
 
-+) Viết bài văn nghị luận 600 chữ **bàn về vai trò** của văn hóa
++) Viết bài văn nghị luận 600 chữ **bàn về vai trò** của văn hóa (vai trò)
 
-+) Viết bài văn nghị luận 600 chữ **bàn về giải pháp** để giữ gìn văn hóa
++) Viết bài văn nghị luận 600 chữ **bàn về giải pháp** để giữ gìn văn hóa (giải pháp á ní)
 
-Ba đề trên là khác nhau.
+Ba đề trên là khác nhau. **Nhớ kỹ là nó khác.**
 
 
 
