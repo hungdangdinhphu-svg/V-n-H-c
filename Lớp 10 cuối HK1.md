@@ -214,6 +214,8 @@ Quy tắc trả lời: **(1) Gọi tên biện pháp → (2) Chỉ ra vị trí 
 - Chủ đề: nỗi buồn thu gắn với nỗi nhớ quê hương, nỗi lo cho đất nước loạn lạc của một nhà thơ lớn tuổi, xa quê.
 - Nghệ thuật: bút pháp tả cảnh ngụ tình, hình ảnh ước lệ nhưng giàu sức gợi, phép đối chỉnh, ngôn ngữ hàm súc đặc trưng Đường thi.
 
+Chả cần đọc cũng thấy cái này nông kkk, sao mà phân tích sâu được lol.
+
 ### 3.3. Thơ hiện đại (Văn bản: *Mùa xuân chín* — Hàn Mặc Tử)
 
 Áp dụng trọn vẹn quy trình giải mã thơ trữ tình đã học (Phần 2, tài liệu lý luận). Gợi ý nhanh về văn bản:
