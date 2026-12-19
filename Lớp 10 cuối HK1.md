@@ -414,21 +414,69 @@ NLXH (từ THPT Trần Nguyên Hãn, cô Phạm Hương):
 
 **Ví dụ trên từng trường hợp:**
 
-TH1 (Dạng đề A, **vai trò**, ý nghĩa, sự cần thiết):
+**TH1 (Dạng đề A, **vai trò**, ý nghĩa, sự cần thiết):**
+
+LĐ1. Vấn đề có ý nghĩa gì đối với cuộc sống mỗi người? (Thay đối nhận thức, thái độ, hành động hình thành nhân cách phát triển năng lực cơ hội, thành công, hạnh phúc.)
+
+LĐ2. Vấn đề có ý nghĩa gì đối với xã hội? (Gắn kết, sẻ chia xây dựng quan hệ tốt đẹp lan tỏa giá trị tích cực hạn chế tiêu cực xây dựng xã hội văn minh, nhân ái.)
+
+LĐ3. Vấn đề có ý nghĩa gì đối với quốc gia? (Tạo nền tảng phát triển
+nguồn nhân lực thúc đây kinh tế, văn
+hóa, giáo dục, khoa học giữ gìn bản
+sắc hội nhập, phát triển bền vững,
+nâng cao vị thể.)
+
+**TH2, B. Bàn về giải pháp**
+
+LĐ1. Con người cần nhận thức như thế nào? (Hiều bản chất, ý nghĩa, cơ hội, thách thức xác định trách nhiệm thay đổi tư duy sai lệch.)
+
+LĐ2. Mỗi người cần làm gì và làm như thế nào? (Trang bị kiến thức, kĩ năng xác định mục tiêu, lập kế hoạch thay đổi thói quen thực hành, tự đánh giá và điều chỉnh.)
+
+LD3. LĐ3. Làm thế nào đề lan tỏa hành động tích cực? (Nêu gương, chia sẻ, truyền cảm hứng tham gia hoạt động cộng đông: phôi hợp gia đình, nhà trường, xã hội sử dụng truyền thông hiệu quả.)
+
+**TH3, C. Bàn về vân đề xã hội nói chung**
+
+LĐ1. Vì sao vấn đề này sinh hoặc đáng quan tâm? (Nhận thức, tâm lí, nhu cầu, thói quen gia đình, nhà trường biến đổi xã hội, khoa học, công nghệ.)
+
+LĐ2. Vấn đề đem lại giá trị hoặc hậu quả gì? (Nhận thức, tình cảm, hành vi, nhân cách học tập, công việc quan hệ xã hội sự phát triển đất nước.)
+
+LĐ3. Cần có thái độ và hành động như thế nào? (Phát huy mặt tích cực hạn chế tiêu cực điều chỉnh nhận thức, hành vi ứng xử có trách nhiệm.)
+
+
+**TH4, D. Thuyết phục từ bỏ thói quen hoặc quan niệm**
+
+LĐ1. Thói quen hoặc quan niệm đó gây hậu quả gì? (Nhận thức, sức khỏe, nhân cách học tập, công việc cơ hội phát triển quan hệ với người khác.)
+
+LĐ2. Từ bỏ sẽ đem lại lợi ích gì? (Thay đôi tư duy, hoàn thiện nhân cách nâng cao chất lượng sống: phát huy năng lực xây dựng quan hệ tốt đẹp.)
+
+LĐ3. Cần làm gì để từ bỏ? (Nhận thức
+tác hại xác định nguyên nhân, lập kế
+hoạch thay thế bằng thói quen tích
+cực tìm hỗ trợ kiên trì tự điều chỉnh.)
 
 
 
++) Mở rộng - Dẫn chứng : Chọn và phân tích dẫn chứng tiêu biểu.
+
+ex: Thực tế cuộc sống có nhiều tẩm gương minh chứng cho (vấn đề nghị luận)...
+
++) Phản để : Phê phán biểu hiện sai lệch.
+
++) Phản biện: Nhìn nhận đa chiều, tránh cực đoan.
 
 
-+) Mở rộng
++) Bài học : Nhận thức đúng hành động, giải pháp cụ thê liên hệ bản thân.
 
-+) Bài học
+
+
 
 **III/Kết bài**
 
-+) Khẳng định lại vấn đề
++) Khẳng định lại vấn đề, giá trị btw
 
-+) Kêu gọi
++) Gửi thông điệp
+
++) Kêu gọi hành động
 
 
 **Ví dụ về 3 đề khác nhau và đáng quan tâm đến việc hiểu rõ đề bài hỏi cái gì:**
