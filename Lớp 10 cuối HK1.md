@@ -99,6 +99,8 @@ Quy tắc trả lời: **(1) Gọi tên biện pháp → (2) Chỉ ra vị trí 
 
 > Mẹo phân biệt hay nhầm: **Ẩn dụ** dựa trên **giống nhau** (A trông giống B) — **Hoán dụ** dựa trên **đi liền nhau trong thực tế** (A luôn gắn với B).
 
+**Câu hỏi: Vốn BPTT sở hữu những thứ rất đáng quân tâm như Ẩn dụ, Hoán dụ, và nhiều thứ phụ, dù không phải tất cả của văn học, nhưng nếu văn học (THPT) là: "Văn học là nghệ thuật dùng ngôn từ để phản ánh đời sống và thể hiện tư tưởng, tình cảm của con người, thông qua hình tượng mang tính hư cấu.", thì có thể coi BPTT chính là một trong những vũ khí rất mạnh chủ lực để từ hình thức -> nội dung thật sự tác giả muốn truyền tải không? Nếu giả sử văn bản không tường minh ấy.**
+
 ### 1.6. Bảng thuật ngữ cốt lõi (tra nhanh khi quên)
 
 | Thuật ngữ | Nghĩa |
