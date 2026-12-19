@@ -49,7 +49,11 @@ Chương trình Ngữ văn 10 HK1 (Kết nối tri thức, tập 1) gồm **4 b�
 
 ### 1.1. Văn học là gì?
 
-> **Văn học là nghệ thuật dùng ngôn từ để phản ánh đời sống và thể hiện tư tưởng, tình cảm của con người, thông qua hình tượng mang tính hư cấu.**
+> **Văn học là nghệ thuật dùng ngôn từ để phản ánh đời sống và thể hiện tư tưởng, tình cảm của con người, thông qua hình tượng mang tính hư cấu.** (Ở lớp 10, nên tập trung hiểu như vậy)
+
+Còn nếu bạn có hứng thú với việc hiểu sâu định nghĩa hay gì đó, có thể tham khảo wikipedia:
+
+"Văn học (chữ Hán: 文學) theo cách nói chung nhất, là bất kỳ tác phẩm nào bằng văn bản. Hiểu theo nghĩa hẹp hơn, thì văn học là dạng văn bản được coi là một hình thức nghệ thuật, hoặc bất kỳ một bài viết nào được coi là có giá trị nghệ thuật hoặc trí tuệ, thường là do cách thức triển khai ngôn ngữ theo những cách khác với cách sử dụng bình thường. Trong các định nghĩa hiện đại hơn, văn học bao hàm cả các văn bản được nói ra hoặc được hát lên (văn học truyền miệng). Sự phát triển trong công nghệ in ấn đã cho phép phân phối và phát triển các tác phẩm chữ viết, và tạo ra loại văn học điện tử."
 
 - **Hình tượng**: con người/sự vật/cảnh vật được dựng lên trong tác phẩm, mang ý nghĩa khái quát hơn chính nó. (VD: chị Dậu không chỉ là một phụ nữ tên Dậu — chị là **hình tượng** người nông dân Việt Nam trước Cách mạng.)
 - **Hư cấu**: bịa, tưởng tượng — nhưng hư cấu để nói sự thật lớn hơn, chứ không phải nói dối. (Ừ, nên hiểu theo cách này, nhưng bản thân tôi thấy nó vẫn là nói dối thôi kkk)
