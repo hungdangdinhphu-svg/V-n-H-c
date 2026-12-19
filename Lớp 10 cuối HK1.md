@@ -423,6 +423,11 @@ NLXH (từ THPT Trần Nguyên Hãn):
 
 +) Viết bài văn nghị luận 600 chữ **bàn về giải pháp** để giữ gìn văn hóa
 
+Ba đề trên là khác nhau.
+
+
+
+
 ---
 
 ## APPENDIX — BÀI 5: TÍCH TRÒ SÂN KHẤU DÂN GIAN (Chèo – Tuồng)
