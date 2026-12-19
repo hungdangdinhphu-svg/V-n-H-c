@@ -19,7 +19,7 @@ Nếu tập trung vào logic, quan tâm đến Model Theory, Godel Incompletenes
 
 Vốn văn học là một ngành nền tảng đủ sâu rộng, để trở nên rất khó có thể có ai ghét nó một cách toàn diện, chủ yếu họ tỏ ra ghét cụ thể những chủ đề, hoặc những việc mình phải làm với một số ngách của văn học, vì văn học được lồng từ truyện, anime, văn hóa, đời sống,... đủ sâu để có thể có ai đó tự tin nói rằng bản thân ghét toàn diện, khó.
 
-Việc nhận ra mối liên kết giữa văn học là một ngành đối xử như thế nào đối với logic, có thể hữu ích cho những người theo khối tự nhiên vốn thích sự chặt chẽ từ toán học. Tương tự với việc nhận ra rằng ngành này quá rộng để bị ghét triệt để.
+Việc nhận ra mối liên kết giữa văn học là một ngành đối xử như thế nào đối với logic, có thể hữu ích cho những người theo khối tự nhiên vốn thích sự chặt chẽ từ toán học. Tương tự với việc nhận ra rằng ngành này quá rộng để bị ghét triệt để. Tuy nhiên, văn học đừng nhầm lẫn với triết, đừng 'overhyped' nó.
 
 ## PHẦN 0 — ĐỌC TRƯỚC: BẠN ĐANG ÔN CÁI GÌ?
 
