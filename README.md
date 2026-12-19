@@ -13,7 +13,7 @@ GDPT 2018 Ngữ Văn: https://thbausen.hcm.edu.vn/chuong-trinh-chinh-thuc/chuong
 
 # Một số nhận xét vai trò của văn học cấp thpt
 
-Ta có thể đã rất quen thuộc với Set Theory hay những thứ chặt chẽ như Triết học, tỏ ra thường xuyên có thể đáp ứng rằng, thỏa mãn hoặc gần như thỏa mãn hoặc trong phần lớn trường hợp thỏa mãn rằng mỗi từ/cụm từ đều dễ dàng chỉ có một định nghĩa chặt chẽ duy nhất, cho phép tồn tại các từ có định nghĩa "rất sát nhau" nhưng không bao giờ là một.
+Ta có thể đã rất quen thuộc với Set Theory hay những thứ chặt chẽ như Triết học, tỏ ra thường xuyên có thể đáp ứng rằng, thỏa mãn hoặc gần như thỏa mãn hoặc trong phần lớn trường hợp thỏa mãn rằng mỗi từ/cụm từ đều dễ dàng chỉ có một định nghĩa chặt chẽ duy nhất, cho phép tồn tại các từ có định nghĩa "rất sát nhau" nhưng không bao giờ là một. Tuy vậy, triết học lại không chặt chẽ như Set Theory, nhưng được xem là chặt hơn Văn học.
 
 Với văn học, nó là môn tập trung vào việc ngược lại, hình thức vẫn có định nghĩa, nhưng có các từ đồng nghĩa, đa nghĩa và tập trung khai thác vào mặt ngược lại, đó chính là nảy sinh nghĩa ở tầng hình thức tách biệt với nghĩa "ẩn", nội dung ẩn sau. Dẫn đến đây là công cụ nén thông tin rất phù hợp trong nhiều trường hợp quan trọng, cụ thể là nén có mất mát. Hơn nữa, nó gắn với lịch sử và con người đủ chặt và đủ phổ thông. Về 'tính chặt chẽ', văn học tỏ ra kém hơn rất nhiều so với Triết học hay Logic học hoặc Toán, nó đúng là có điểm yếu nghiêm trọng trong nhiều trường hợp, nên văn học vẫn đang hoạt động đúng những gì nó nên làm, và nên được người dung tách bạch rõ giữa văn và triết.
 
