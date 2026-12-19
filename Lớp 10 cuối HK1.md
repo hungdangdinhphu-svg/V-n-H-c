@@ -392,13 +392,13 @@ Luôn bám sát 2 trục đã học (mục 1.2): **chỉ ra HÌNH THỨC nghệ 
 
 NLXH (từ THPT Trần Nguyên Hãn, cô Phạm Hương):
 
-**I/Mở Bài**
+**I/Mở bài**
 
 +) Đưa một câu danh ngôn vào
 
 +) Giới thiệu vấn đề nghị luận btw
 
-**II/TB**
+**II/Thân bài**
 
 +) Giải thích...từ khóa, bản chất vấn đề
 
@@ -410,13 +410,17 @@ NLXH (từ THPT Trần Nguyên Hãn, cô Phạm Hương):
 
 + Nêu luận điểm -> Lí giải -> Phân tích -> Khẳng định luận điểm
 
+**Ví dụ trên từng trường hợp:**
+
+TH1 (Dạng đề A, vai trò, ý nghĩa, sự cần thiết):
+
 
 
 +) Mở rộng
 
 +) Bài học
 
-**III/KB**
+**III/Kết bài**
 
 +) Khẳng định lại vấn đề
 
