@@ -390,7 +390,7 @@ Luôn bám sát 2 trục đã học (mục 1.2): **chỉ ra HÌNH THỨC nghệ 
 
 ### 6.5 Alright
 
-NLXH (từ THPT Trần Nguyên Hãn):
+NLXH (từ THPT Trần Nguyên Hãn, cô Phạm Hương):
 
 **I/Mở Bài**
 
