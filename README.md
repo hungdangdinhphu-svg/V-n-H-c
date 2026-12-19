@@ -10,3 +10,10 @@ Ai đó có trình độ còn nói với tôi, "Không phải ai cũng có tâm 
 Vậy, văn học có đáp ứng được điều kiện này không: Mỗi một từ/cụm từ ngữ đều chỉ có một định nghĩa chặt chẽ cho nó. Và dù có nhiều từ ngữ có nghĩa 'gần' nhau, nhưng chúng vẫn có định nghĩa khác nhau, phân biệt được?
 
 GDPT 2018 Ngữ Văn: https://thbausen.hcm.edu.vn/chuong-trinh-chinh-thuc/chuong-trinh-giao-duc-pho-thong-2018-mon-ngu-van/ctmb/85329/442904
+
+# Một số nhận xét vai trò của văn học cấp thpt
+
+Ta có thể đã rất quen thuộc với Set Theory hay những thứ chặt chẽ như Triết học, tỏ ra thường xuyên có thể đáp ứng rằng, thỏa mãn hoặc gần như thỏa mãn hoặc trong phần lớn trường hợp thỏa mãn rằng mỗi từ/cụm từ đều dễ dàng chỉ có một định nghĩa chặt chẽ duy nhất, cho phép tồn tại các từ có định nghĩa "rất sát nhau" nhưng không bao giờ là một.
+
+Với văn học, nó là môn tập trung vào việc ngược lại, hình thức vẫn có định nghĩa, nhưng có các từ đồng nghĩa, đa nghĩa và tập trung khai thác vào mặt ngược lại, đó chính là nảy sinh nghĩa ở tầng hình thức tách biệt với nghĩa "ẩn", nội dung ẩn sau.
+
