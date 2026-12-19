@@ -482,10 +482,8 @@ Mỗi lần luyện, hãy **tự chạy lại quy trình giải mã từ đầu*
 
 Đừng hiểu nhầm, tôi cũng chả thích văn đâu:p.
 
-kkk, thứ nghệ thuật không chặt chẽ ?
 
 ---
 
 *Tài liệu được biên soạn dựa trên tinh thần và cấu trúc của Chương trình Giáo dục phổ thông 2018 môn Ngữ văn (Bộ GD&ĐT) cấp Trung học phổ thông, tổng hợp từ các khái niệm lý luận văn học cơ bản được giảng dạy trong chương trình.*
 
-(Cho tới khi nó không phải như vậy, đoán xem)
