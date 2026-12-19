@@ -52,7 +52,7 @@ Chương trình Ngữ văn 10 HK1 (Kết nối tri thức, tập 1) gồm **4 b�
 > **Văn học là nghệ thuật dùng ngôn từ để phản ánh đời sống và thể hiện tư tưởng, tình cảm của con người, thông qua hình tượng mang tính hư cấu.**
 
 - **Hình tượng**: con người/sự vật/cảnh vật được dựng lên trong tác phẩm, mang ý nghĩa khái quát hơn chính nó. (VD: chị Dậu không chỉ là một phụ nữ tên Dậu — chị là **hình tượng** người nông dân Việt Nam trước Cách mạng.)
-- **Hư cấu**: bịa, tưởng tượng — nhưng hư cấu để nói sự thật lớn hơn, chứ không phải nói dối.
+- **Hư cấu**: bịa, tưởng tượng — nhưng hư cấu để nói sự thật lớn hơn, chứ không phải nói dối. (Ừ, nên hiểu theo cách này, nhưng bản thân tôi thấy nó vẫn là nói dối thôi kkk)
 
 **Khi phân tích bất kỳ tác phẩm nào, luôn trả lời theo 2 lớp:**
 - Lớp 1 (bề mặt): Chuyện gì xảy ra, ai, ở đâu?
