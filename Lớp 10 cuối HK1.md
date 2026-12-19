@@ -9,6 +9,8 @@ Vậy, văn học có đáp ứng được điều kiện này không: Mỗi m�
 
 Câu trả lời là văn học có các từ đồng nghĩa, đa nghĩa.
 
+Vậy, một trong những dạng logic cốt lõi đáng quan tâm là nền tảng Toán học thường tỏ ra không chặt chẽ trong văn học? Ta biết rằng có dạng logic chặt chẽ hơn, có vẻ bạn sẽ nghĩ đến: https://en.wikipedia.org/wiki/Set_theory
+
 
 ## PHẦN 0 — ĐỌC TRƯỚC: BẠN ĐANG ÔN CÁI GÌ?
 
