@@ -1,5 +1,7 @@
 *gdpt 2018 văn: https://thbausen.hcm.edu.vn/chuong-trinh-chinh-thuc/chuong-trinh-giao-duc-pho-thong-2018-mon-ngu-van/ctmb/85329/442904
 
+Nguồn internet chủ yếu.
+
 # ÔN THI CUỐI HK1 — NGỮ VĂN 10 (SGK Kết nối tri thức với cuộc sống)
 ### Tài liệu
 
