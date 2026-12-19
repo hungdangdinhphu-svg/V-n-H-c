@@ -388,6 +388,34 @@ Luôn bám sát 2 trục đã học (mục 1.2): **chỉ ra HÌNH THỨC nghệ 
 4. Phản biện/mở rộng: 1 câu nhìn ở góc khác hoặc phê phán biểu hiện trái ngược (tránh phiến diện).
 5. Câu kết: bài học nhận thức – hành động của bản thân.
 
+### 6.5 Alright
+
+NLXH (từ THPT Trần Nguyên Hãn):
+
+**I/Mở Bài**
+
++) Đưa một câu danh ngôn vào
+
++) Giới thiệu vấn đề
+
+**II/TB**
+
++) Giải thích
+
++) Bàn luận
+
++) Mở rộng
+
++) Bài học
+
+**III/KB**
+
++) Khẳng định lại vấn đề
+
++) Kêu gọi
+
+
+
 ---
 
 ## PHẦN 7 — CHECKLIST ÔN THI + MẸO LÀM BÀI
