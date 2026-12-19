@@ -416,38 +416,10 @@ NLXH (từ THPT Trần Nguyên Hãn):
 
 
 
----
-
-## PHẦN 7 — CHECKLIST ÔN THI + MẸO LÀM BÀI
-
-### 7.1. Checklist tự kiểm tra trước khi thi
-
-- [ ] Thuộc và phân biệt được đặc trưng **5 thể loại**: Thần thoại – Truyện truyền kì – Truyện ngắn hiện đại – Thơ (hai-cư/Đường luật/hiện đại) – Sử thi – Văn nghị luận.
-- [ ] Thuộc bảng **biện pháp tu từ** (mục 1.5) và công thức trả lời "Gọi tên → Chỉ vị trí → Nêu tác dụng".
-- [ ] Nắm được **nội dung + nghệ thuật** của 7-8 văn bản chính (Thần Trụ Trời, Chuyện chức Phán sự đền Tản Viên, Chữ người tử tù, Thu hứng, Mùa xuân chín, Hiền tài là nguyên khí quốc gia, Héc-to từ biệt Ăng-đrô-mác, Đăm Săn đi bắt Nữ Thần Mặt Trời).
-- [ ] Thuộc **4 mức độ câu hỏi đọc hiểu** và cách trả lời phù hợp từng mức.
-- [ ] Thuộc nằm lòng **3 dàn ý Viết** (Phần 6): phân tích truyện, phân tích thơ, thuyết phục từ bỏ thói quen/quan niệm.
-- [ ] Luyện viết ít nhất 2-3 bài/đoạn hoàn chỉnh theo đúng thời gian thi thực tế (tự bấm giờ).
-
-### 7.2. Mẹo ăn điểm khi gặp VĂN BẢN LẠ (ngoài SGK) trong phần Đọc hiểu
-
-1. Đọc nhan đề + chú thích (tác giả, nguồn, hoàn cảnh) trước — thường gợi mở ngay thể loại và chủ đề.
-2. Xác định nhanh: đây là **truyện hay thơ hay nghị luận**? → từ đó chọn đúng "bộ công cụ" phân tích tương ứng (Phần 2, 3, hoặc 4 bên trên).
-3. Với câu hỏi "Nhận biết": trả lời thẳng, không lan man, không cần giải thích.
-4. Với câu hỏi "Thông hiểu/Vận dụng": luôn bám sát 3 bước **Gọi tên – Chỉ dẫn chứng – Nêu tác dụng/ý nghĩa**, không được trả lời chung chung kiểu "làm cho câu văn hay hơn" (giám khảo không cho điểm, phải nói **hay NHƯ THẾ NÀO, gợi điều gì cụ thể**).
-5. Với câu "Vận dụng cao" (liên hệ bản thân): phải có **chính kiến rõ ràng + lí lẽ + 1 dẫn chứng/trải nghiệm thực tế của bản thân**, viết thành đoạn mạch lạc, không viết 1 câu qua loa.
-
-### 7.3. Mẹo ăn điểm khi viết bài NLVH/NLXH
-
-- Luôn **trích dẫn trực tiếp từ văn bản** (từ, cụm từ, câu thơ/văn) làm bằng chứng cho mỗi luận điểm — không phân tích suông, không bịa dẫn chứng.
-- Không kể lại toàn bộ cốt truyện/diễn xuôi cả bài thơ — chỉ chọn những chi tiết/hình ảnh/câu chữ **đắt giá nhất** để phân tích sâu.
-- Luôn có bước "nêu tác dụng/ý nghĩa" sau mỗi dẫn chứng — đây là phần **chiếm điểm nhiều nhất**, đừng bỏ qua.
-- Viết câu mở đoạn rõ luận điểm cho mỗi đoạn thân bài (giám khảo chấm nhanh, nhìn câu đầu đoạn là biết bạn có luận điểm rõ ràng hay không).
-- Soát lỗi chính tả, lỗi diễn đạt, lỗi dùng từ trước khi nộp bài (lỗi nhỏ nhưng cộng dồn sẽ trừ điểm).
 
 ---
 
-## PHỤ LỤC — BÀI 5: TÍCH TRÒ SÂN KHẤU DÂN GIAN (Chèo – Tuồng)
+## APPENDIX — BÀI 5: TÍCH TRÒ SÂN KHẤU DÂN GIAN (Chèo – Tuồng)
 
 *(Bài này nằm cuối tập 1, có thể KHÔNG nằm trong phạm vi thi HK1 tuỳ tiến độ dạy của cô — nên hỏi lại cô/thầy để chắc chắn. Tóm tắt nhanh để phòng hờ.)*
 
