@@ -9,9 +9,9 @@ Vậy, văn học có đáp ứng được điều kiện này không: Mỗi m�
 
 Câu trả lời là văn học có các từ đồng nghĩa, đa nghĩa.
 
-Vậy, một trong những dạng logic cốt lõi đáng quan tâm là nền tảng Toán học thường tỏ ra không chặt chẽ trong văn học? Ta biết rằng có dạng logic chặt chẽ hơn, có vẻ bạn sẽ nghĩ đến: https://en.wikipedia.org/wiki/Set_theory
+Vậy, một trong những dạng logic cốt lõi đáng quan tâm là nền tảng Toán học thường tỏ ra không chặt chẽ trong văn học? Ta biết rằng có dạng logic chặt chẽ hơn, có vẻ bạn sẽ nghĩ đến (Lý thuyết tập hợp): https://en.wikipedia.org/wiki/Set_theory
 
-"Văn học là công cụ nén thông tin, nhưng là nén có mất mát (information theory, shannon,...), là điểm mạnh và điểm văn học tập trung khai thác, tuy nhiên nó là một trong điểm mơ hồ dễ gây hiểu nhầm đối với nhiều người, nảy ra nhiều trò lừa đảo quanh nó."-Đ.Đ.P.H
+**"Văn học là công cụ nén thông tin, nhưng là nén có mất mát (information theory, shannon,...), là điểm mạnh và điểm văn học tập trung khai thác, tuy nhiên nó là một trong điểm mơ hồ dễ gây hiểu nhầm đối với nhiều người, nảy ra nhiều trò lừa đảo quanh nó."-Đ.Đ.P.H**
 
 Nếu tập trung vào logic, quan tâm đến Model Theory, Godel Incompleteness Theorem,...
 
