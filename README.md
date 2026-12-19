@@ -17,3 +17,5 @@ Ta có thể đã rất quen thuộc với Set Theory hay những thứ chặt c
 
 Với văn học, nó là môn tập trung vào việc ngược lại, hình thức vẫn có định nghĩa, nhưng có các từ đồng nghĩa, đa nghĩa và tập trung khai thác vào mặt ngược lại, đó chính là nảy sinh nghĩa ở tầng hình thức tách biệt với nghĩa "ẩn", nội dung ẩn sau. Dẫn đến đây là công cụ nén thông tin rất phù hợp trong nhiều trường hợp quan trọng, cụ thể là nén có mất mát. Hơn nữa, nó gắn với lịch sử và con người đủ chặt và đủ phổ thông. Về 'tính chặt chẽ', văn học tỏ ra kém hơn rất nhiều so với Triết học hay Logic học hoặc Toán, nó đúng là có điểm yếu nghiêm trọng trong nhiều trường hợp, nên văn học vẫn đang hoạt động đúng những gì nó nên làm, và nên được người dung tách bạch rõ giữa văn và triết.
 
+Văn học có thể nhiều trường hợp tỏ ra là công cụ có thể truyền đạt gần đúng tốt hơn cho những thứ phức tạp mà chính bản thân người nói cũng chưa thể viết nó ra một cách chặt chẽ. Nhưng nó không chặt chẽ, nó chỉ gần đúng, hoặc có liên quan...
+
