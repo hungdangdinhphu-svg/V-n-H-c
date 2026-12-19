@@ -5,6 +5,8 @@
 
 ---
 
+**Học văn đã lâu, ai cũng thấy nó có những thứ khá cấn, kiểu như, tại sao nói một đằng, hiểu theo một nẻo khác, dù nẻo đó trông cũng hợp lý, nhưng tạo ra sự khó chịu, và vì sao nó vẫn tỏ ra rất hiệu quả và là vẻ đẹp?**
+
 Vậy, văn học có đáp ứng được điều kiện này không: Mỗi một từ/cụm từ ngữ đều chỉ có một định nghĩa chặt chẽ cho nó. Và dù có nhiều từ ngữ có nghĩa 'gần' nhau, nhưng chúng vẫn có định nghĩa khác nhau, phân biệt được?
 
 Câu trả lời là văn học có các từ đồng nghĩa, đa nghĩa.
