@@ -19,4 +19,4 @@ Với văn học, nó là môn tập trung vào việc ngược lại, hình th�
 
 Văn học có thể nhiều trường hợp tỏ ra là công cụ có thể truyền đạt gần đúng tốt hơn cho những thứ phức tạp mà chính bản thân người nói cũng chưa thể viết nó ra một cách chặt chẽ. Nhưng nó không chặt chẽ, nó chỉ gần đúng, hoặc có liên quan...
 
-Tôi nghĩ nếu nội dung và hình thức là một theo một cách chặt chẽ đặc biệt nào đó, nó trông như Toán học vậy.
+Tôi nghĩ nếu nội dung và hình thức là một theo một cách chặt chẽ đặc biệt nào đó, nó trông như Toán học vậy. (Na ná: Mỗi một từ/cụm từ ngữ đều chỉ có một định nghĩa chặt chẽ cho nó. Và dù có nhiều từ ngữ có nghĩa 'gần' nhau, nhưng chúng vẫn có định nghĩa khác nhau, phân biệt được.)
