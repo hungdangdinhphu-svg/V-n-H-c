@@ -396,13 +396,21 @@ NLXH (từ THPT Trần Nguyên Hãn):
 
 +) Đưa một câu danh ngôn vào
 
-+) Giới thiệu vấn đề
++) Giới thiệu vấn đề nghị luận btw
 
 **II/TB**
 
-+) Giải thích
++) Giải thích...từ khóa, bản chất vấn đề
 
-+) Bàn luận
++) Bàn luận:
+
+- Nêu ít nhất 3 luận điểm
+
+- Cụ thể:
+
++ Nêu luận điểm -> Lí giải -> Phân tích -> Khẳng định luận điểm
+
+
 
 +) Mở rộng
 
