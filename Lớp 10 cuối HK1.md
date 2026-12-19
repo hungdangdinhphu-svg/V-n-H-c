@@ -5,6 +5,11 @@
 
 ---
 
+Vậy, văn học có đáp ứng được điều kiện này không: Mỗi một từ/cụm từ ngữ đều chỉ có một định nghĩa chặt chẽ cho nó. Và dù có nhiều từ ngữ có nghĩa 'gần' nhau, nhưng chúng vẫn có định nghĩa khác nhau, phân biệt được?
+
+Câu trả lời là văn học có các từ đồng nghĩa, đa nghĩa.
+
+
 ## PHẦN 0 — ĐỌC TRƯỚC: BẠN ĐANG ÔN CÁI GÌ?
 
 Chương trình Ngữ văn 10 HK1 (Kết nối tri thức, tập 1) gồm **4 bài học chính** (+ 1 bài phụ ít trọng tâm hơn):
