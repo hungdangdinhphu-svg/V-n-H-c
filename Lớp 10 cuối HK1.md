@@ -13,6 +13,8 @@ Vậy, một trong những dạng logic cốt lõi đáng quan tâm là nền t�
 
 Văn học là công cụ nén thông tin, nhưng là nén có mất mát, là điểm mạnh và điểm văn học tập trung khai thác, tuy nhiên nó là một trong điểm mơ hồ dễ gây hiểu nhầm đối với nhiều người, nảy ra nhiều trò lừa đảo quanh nó.
 
+Nếu tập trung vào logic, quan tâm đến Model Theory, Godel Incompleteness Theorem,...
+
 ## PHẦN 0 — ĐỌC TRƯỚC: BẠN ĐANG ÔN CÁI GÌ?
 
 Chương trình Ngữ văn 10 HK1 (Kết nối tri thức, tập 1) gồm **4 bài học chính** (+ 1 bài phụ ít trọng tâm hơn):
