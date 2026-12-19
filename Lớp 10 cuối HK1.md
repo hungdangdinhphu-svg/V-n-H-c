@@ -1,5 +1,5 @@
 # ÔN THI CUỐI HK1 — NGỮ VĂN 10 (SGK Kết nối tri thức với cuộc sống)
-### Tài liệu học từ A → Z, dành cho người "mất gốc Văn" — target 7.5+
+### Tài liệu học từ A → Z, dành cho người "mất gốc Văn" — target 7.5+ (chắc thế?)
 
 ---
 
