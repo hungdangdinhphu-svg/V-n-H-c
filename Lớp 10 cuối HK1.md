@@ -415,7 +415,13 @@ NLXH (từ THPT Trần Nguyên Hãn):
 +) Kêu gọi
 
 
+**Ví dụ về 3 đề khác nhau và đáng quan tâm đến việc hiểu rõ đề bài hỏi cái gì:**
 
++) Viết bài văn nghị luận 600 chữ **bàn về văn hóa truyền thống**
+
++) Viết bài văn nghị luận 600 chữ **bàn về vai trò** của văn hóa
+
++) Viết bài văn nghị luận 600 chữ **bàn về giải pháp** để giữ gìn văn hóa
 
 ---
 
